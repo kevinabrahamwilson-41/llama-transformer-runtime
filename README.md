@@ -783,20 +783,7 @@ sudo /usr/local/cuda/bin/ncu -o results.ncu-rep --csv ./gemm_2048x2048
 2. **Attention vs cuDNN**: FlashAttention vs hand-optimized ops
 3. **E2E Token Generation**: Latency from input to output
 4. **Memory Bandwidth Utilization**: Actual vs theoretical peak
-
----
-
-## Documentation Files
-
-Detailed technical documentation is available in `docs/`:
-
-- **`architecture.md`** — In-depth execution model and data flow
-- **`kernels.md`** — Per-kernel specifications and algorithms
-- **`memory.md`** — Detailed memory layout and allocation strategies
-- **`tokenizer.md`** — BPE algorithm and vocabulary management
-- **`profiling.md`** — Nsight Compute guide and metric interpretation
-- **`benchmarking.md`** — Performance evaluation methodology and results
-
+5. 
 ---
 
 ## Project Status
